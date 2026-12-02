@@ -475,6 +475,7 @@ const secondChoices = [
 let round = 1;
 let hasStarted = false;
 const storyFeedbackDelay = 2650;
+const coverToStoryDelay = 2950;
 
 flowerButton.addEventListener("click", () => {
   const isBloomed = iris.classList.toggle("is-bloomed");
@@ -494,7 +495,7 @@ flowerButton.addEventListener("click", () => {
       cover.hidden = true;
       story.hidden = false;
       storyTitle.focus?.();
-    }, 950);
+    }, coverToStoryDelay);
 
     if (music.querySelector("source") || music.canPlayType("audio/mpeg")) {
       music.play().catch(() => {
